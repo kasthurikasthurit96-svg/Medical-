@@ -103,16 +103,14 @@ Several visualizations are created:
 
 * Pie Charts
   
-  <img width="1582" height="535" alt="image" src="https://github.com/user-attachments/assets/abec77f0-38b4-44d7-8c7d-d29cf63da030" />
-  <img width="1600" height="531" alt="image" src="https://github.com/user-attachments/assets/ccd145fb-a8d7-4c07-b3fc-1d380ed8441a" />
+  <img width="628" height="640" alt="image" src="https://github.com/user-attachments/assets/46384673-0589-40d1-af3f-3f5f12287538" />
+
+
+  <img width="621" height="645" alt="image" src="https://github.com/user-attachments/assets/1936cfe3-e6e5-4a66-8036-57dbebef1b66" />
 
 * Correlation Heatmaps
   
-  <img width="625" height="528" alt="image" src="https://github.com/user-attachments/assets/35792ba5-7df8-43d3-b867-40aaa837880f" />
-
-* Bar Charts
-  
-  <img width="1632" height="562" alt="image" src="https://github.com/user-attachments/assets/fdc3fb86-1e5f-4877-b880-d5647d7f159b" />
+<img width="970" height="667" alt="image" src="https://github.com/user-attachments/assets/a9b38212-a164-4deb-811d-8589e1a4df41" />
 
 These visualizations reveal relationships between variables and insurance costs.
 
